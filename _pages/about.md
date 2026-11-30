@@ -124,11 +124,8 @@ Yushen Zuo, Jun Xiao, Kin-Chung Chan, Rongkang Dong, Cuixin Yang, **Zongqi He**,
 </div>
 
 ## 🎖 Honors and Awards
-- *2025.03* NTIRE 2025 Challenge on Night Photography Rendering - 5th place.
-- *2025.03* NTIRE 2025 Challenge on Ambient Light Normalization - 6th place.
 - *2025.03* NTIRE 2025 Challenge on Restore Any Image Model (RAIM) in the Wild - Track 1 - 3rd place.
-- *2024.08* AIM 2024 Challenge on Sparse Neural Rendering - Track 1 - 3 views - 3rd place.
-- *2024.08* AIM 2024 Challenge on Sparse Neural Rendering - Track 2 - 9 views - 3rd place.  
+- *2024.08* AIM 2024 Challenge on Sparse Neural Rendering - Track 1/2 - 3rd place.
 - *2024.08* AIM 2024 Challenge on Efficient Video Super-Resolution for AV1 Compressed Content - 2nd place. 
 - *2022-2024* Dean’s Honours List (two years)
 - *2023* HKSAR Government Talent Development Scholarship
