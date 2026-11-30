@@ -19,8 +19,7 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
-Hi, I'm Zongqi He. I received my Bachelor's degree from the [Department of Electrical and Electronic Engineering](https://www.polyu.edu.hk/en/eee/) at [The Hong Kong Polytechnic University](https://www.polyu.edu.hk/en/). I was very fortunate to be advised by [Prof. Kenneth K. M. Lam](https://www.eie.polyu.edu.hk/~enkmlam/) during my undergraduate studies.
-I am now a Ph.D. student at [The University of Hong Kong](https://www.hku.hk/), [Computational Imaging & Mixed Representation Laboratory @ HKU](https://hku.welight.fun/), advised by [Yifan (Evan) Peng](https://www.eee.hku.hk/~evanpeng/).
+Hi, I'm Zongqi He. I am now a Ph.D. student at [The University of Hong Kong](https://www.hku.hk/), advised by [Yifan (Evan) Peng](https://www.eee.hku.hk/~evanpeng/) at the [Computational Imaging & Mixed Representation Laboratory @ HKU](https://hku.welight.fun/). I received my Bachelor's degree from the [Department of Electrical and Electronic Engineering](https://www.polyu.edu.hk/en/eee/) at [The Hong Kong Polytechnic University](https://www.polyu.edu.hk/en/). I was very fortunate to be advised by [Prof. Kenneth K. M. Lam](https://www.eie.polyu.edu.hk/~enkmlam/) during my undergraduate studies.
 
 My research interests include computer vision, deep learning, low-level vision, and 3D/4D reconstruction.
 
