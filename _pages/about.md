@@ -1,7 +1,7 @@
 ---
 permalink: /
 title: ""
-seo_title: "Zongqi He | Computer Vision PhD Student at HKU"
+seo_title: "Zongqi He's Homepage"
 description: "Zongqi He is a PhD student at The University of Hong Kong (HKU) researching computer vision, deep learning, and 3D/4D reconstruction. View publications and projects."
 excerpt: ""
 author_profile: true
