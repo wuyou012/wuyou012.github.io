@@ -1,6 +1,6 @@
 <!-- begin SEO -->
 {% assign canonical_url = page.url | replace: "/index.html", "/" | absolute_url %}
-{% assign seo_title = page.seo_title | default: page.title | default: site.title | markdownify | strip_html | strip_newlines | escape_once %}
+{% assign seo_title = page.seo_title | default: page.title | default: site.title | strip_html | strip_newlines | strip | escape_once %}
 {% assign seo_description = page.description | default: page.excerpt | default: site.description | markdownify | strip_html | strip_newlines | escape_once %}
 
 <title>{{ seo_title }}</title>
