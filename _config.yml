@@ -8,6 +8,7 @@
 # Site Settings
 title                    : "Zongqi He"
 description              : "Ph.D. Student at The University of Hong Kong (HKU)."
+url                      : "https://wuyou012.github.io"
 repository               : "wuyou012/wuyou012.github.io"
 google_scholar_stats_use_cdn : true
 
@@ -21,7 +22,7 @@ baidu_site_verification  :  # get baidu_site_verification from https://ziyuan.ba
 
 # Site Author
 author:
-  name             : "Zongqi HE"
+  name             : "Zongqi He"
   avatar           : "images/android-chrome-512x512.png"
   bio              :
   location         : "HONG KONG, China"

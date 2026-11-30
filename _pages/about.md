@@ -1,6 +1,8 @@
 ---
 permalink: /
 title: ""
+seo_title: "Zongqi He | Computer Vision PhD Student at HKU"
+description: "Zongqi He is a PhD student at The University of Hong Kong (HKU) researching computer vision, deep learning, and 3D/4D reconstruction. View publications and projects."
 excerpt: ""
 author_profile: true
 redirect_from: 
@@ -23,15 +25,14 @@ I am now a Ph.D. student at [The University of Hong Kong](https://www.hku.hk/), 
 My research interests include computer vision, deep learning, low-level vision, and 3D/4D reconstruction.
 
 
-# 🔥 News
+## 🔥 News
 - *2026.07*: &nbsp;🎉🎉 Our paper [SfM-free 3D Gaussian Splatting from Extremely Sparse View](https://doi.org/10.1016/j.cag.2026.104684) is now available online in **Computers & Graphics**.
 - *2026.06*: &nbsp;🎉🎉 Our paper [PhyGaP: Physically-Grounded Gaussians with Polarization Cues](https://kelvar00.github.io/PhyGaP/) was selected as a **CVPR 2026 Oral** presentation.
 - *2026.06*: &nbsp;🎉🎉 Our paper [PhysInOne: Visual Physics Learning and Reasoning in One Suite](https://vlar-group.github.io/PhysInOne.html) was presented at **CVPR 2026**.
 - *2026.05*: &nbsp;🎉🎉 Our paper [Augmented Reality Integration Improves Ergonomics in Dynamic Navigation for Dental Implant Surgery](https://doi.org/10.1002/jsid.70061) received the **Distinguished Student Paper Award** at **SID 2026**.
 - *2025.12*: &nbsp;🎉🎉 I joined **The University of Hong Kong (HKU)** as a Ph.D. student.
-- 
 
-# 🚧 Ongoing Projects
+## 🚧 Ongoing Projects
 * **RestoreAvatars:** Developing a high-fidelity head-avatar reconstruction method that is robust to degraded facial sequences from old films.
 * **ConsistNav:** Improving action consistency in zero-shot object navigation through semantic executive control.
 * **Continuous-Time Gaussian Motion Adapters:** Adapting frozen dynamic-scene reconstruction models with continuous-time Gaussian motion representations.
@@ -39,7 +40,7 @@ My research interests include computer vision, deep learning, low-level vision, 
 * **Generative Sparse-View Synthesis:** Investigating collaborative learning for sparse-view synthesis based on generative 3D Gaussian splatting.
 
 
-# 📝 Publications 
+## 📝 Publications
 
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">CVPR 2026 Oral</div><img src='images/PhyGaP_pipeline.png' alt="PhyGaP pipeline" width="80%"></div></div>
 <div class='paper-box-text' markdown="1">
@@ -123,7 +124,7 @@ Yushen Zuo, Jun Xiao, Kin-Chung Chan, Rongkang Dong, Cuixin Yang, **Zongqi He**,
 </div>
 </div>
 
-# 🎖 Honors and Awards
+## 🎖 Honors and Awards
 - *2025.03* NTIRE 2025 Challenge on Night Photography Rendering - 5th place.
 - *2025.03* NTIRE 2025 Challenge on Ambient Light Normalization - 6th place.
 - *2025.03* NTIRE 2025 Challenge on Restore Any Image Model (RAIM) in the Wild - Track 1 - 3rd place.
@@ -133,7 +134,7 @@ Yushen Zuo, Jun Xiao, Kin-Chung Chan, Rongkang Dong, Cuixin Yang, **Zongqi He**,
 - *2022-2024* Dean’s Honours List (two years)
 - *2023* HKSAR Government Talent Development Scholarship
 
-# 💻 Project Experience
+## 💻 Project Experience
 * **Computer Vision, 3D Reconstruction, and Image Processing** — *The Hong Kong Polytechnic University, advised by Jun Xiao and Kenneth Lam*
   * Developed SIDGaussian for sparse-view novel view synthesis with semantic and local-depth regularization; this work was accepted by ICASSP 2025.
   * Built a one-step, multi-view-consistent diffusion framework with vision conditioning and LoRA-based adaptation for efficient style transfer.
@@ -142,7 +143,7 @@ Yushen Zuo, Jun Xiao, Kin-Chung Chan, Rongkang Dong, Cuixin Yang, **Zongqi He**,
   * Contributed to the development of PhysInOne, a large-scale suite for visual physics learning and reasoning.
   * Built foundational Unreal Engine and Unity skills for scene construction and animation workflows, and created UE materials and procedural workflows for scalable scene creation.
 
-# 📖 Educations
+## 📖 Educations
 - *2021.09 - 2025.10*, The Hong Kong Polytechnic University. 
 - *2025.12 - now*, The University of Hong Kong.
 
@@ -150,7 +151,7 @@ Yushen Zuo, Jun Xiao, Kin-Chung Chan, Rongkang Dong, Cuixin Yang, **Zongqi He**,
 I love exploring different cultures, landscapes, and lifestyles through travel. So far, I have been to
 <span>&#127469;&#127472;</span> <span>&#127474;&#127476;</span> <span>&#127472;&#127475;</span> <span>&#127462;&#127482;</span> <span>&#127471;&#127477;</span> -->
 
-# 💻 Internships
+## 💻 Internships
 - *2022.06 - 2022.08*, [Plaper (HK) Limited](https://plaper.hk/), Hong Kong.
 
 
